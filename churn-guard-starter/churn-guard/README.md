@@ -68,18 +68,10 @@ churn-guard/
    └─ test_smoke.py
 ```
 
-## Push to GitHub
-```bash
-git init
-git add .
-git commit -m "feat: initial commit for ChurnGuard"
-git branch -M main
-git remote add origin https://github.com/<YOUR_USERNAME>/churn-guard.git
-git push -u origin main
-```
+
 
 ## Notes
 - Uses only lightweight, widely available libraries.
 - Swap in a real dataset later (e.g., telecom or SaaS churn). Update `data/raw` and adjust features if needed.
-"# Churn-Guard-" 
-"# Churn-Guard-" 
+
+
