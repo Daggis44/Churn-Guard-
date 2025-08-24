@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+fastapi
+uvicorn
+pydantic>=2
+joblib
+pytest
+black
+flake8
+pre-commit
